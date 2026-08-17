@@ -1,16 +1,33 @@
-# quizapp
+# 🧠 Quiz App
 
-A new Flutter project.
+An interactive **Flutter Quiz App** that allows users to answer questions, track their score, and complete the quiz within a limited time.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* ❓ Multiple quiz questions
+* ☑️ Answer selection
+* ⏱️ Countdown timer
+* 📊 Score tracking
+* 🏆 Quiz result screen
+* 📱 Interactive and responsive UI
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* 💙 Flutter
+* 🎯 Dart
+* 🎨 Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Getting Started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## 🎯 Project Goal
+
+This project was built to practice **Flutter UI development, timer handling, user interactions, question management, and score calculation**.
+
+## 👨‍💻 Developer
+
+**Omar Ahmed** — Flutter Developer
